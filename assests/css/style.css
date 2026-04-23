@@ -997,3 +997,95 @@ body {
 .form_btn:hover {
     background: darkorange;
 }
+
+/* =========================================
+   RESPONSIVE DESIGN (TABLET & MOBILE) 
+   ========================================= */
+
+/* --- Tablet (e.g. iPad) --- */
+@media screen and (max-width: 1100px) {
+    .nav_links { display: none; } /* Hide complicated nav on tablet/mobile */
+    
+    .heroimg {
+        flex-direction: column;
+        min-height: auto;
+        background-position: bottom right, center;
+        background-size: 50%, cover;
+    }
+
+    .hero_left { padding: 40px 32px; text-align: center; }
+    .hero_search_bar { margin: 0 auto; }
+    
+    .exclu_cards, .pop_cat_grid, .pop_rest_grid {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .exclu_card, .pop_cat_card, .pop_rest_card {
+        flex: 0 0 calc(50% - 16px); /* 2 columns on tablet */
+        min-width: 200px;
+    }
+}
+
+/* --- Mobile (Phones) --- */
+@media screen and (max-width: 768px) {
+    .m_body { width: 100%; }
+    
+    .discount {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+        padding: 10px 16px;
+    }
+    
+    .logo {
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px 16px;
+    }
+
+    .heroimg {
+        background-image: url('../img/hero_bg_dark.png'); /* Simplify background for mobile */
+        background-size: cover;
+    }
+
+    .hero_heading { font-size: 1.8rem; }
+    
+    .hero_right {
+        padding: 20px 16px;
+    }
+    
+    .exclu_card, .pop_cat_card, .pop_rest_card {
+        flex: 0 0 100%; /* 1 column on mobile */
+    }
+
+    .pop_cat_title, .pop_rest_title, .exclu_title {
+        text-align: center;
+    }
+
+    .review {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 10px;
+    }
+    
+    .form_row {
+        flex-direction: column;
+    }
+
+    .footer_top {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .footer_apps, .footer_social {
+        justify-content: center;
+    }
+
+    .footer_bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+}
